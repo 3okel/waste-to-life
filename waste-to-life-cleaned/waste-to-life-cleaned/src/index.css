@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+  --font-arabic: 'IBM Plex Sans Arabic', sans-serif;
+  --background: 40 33% 98%;
+  --foreground: 153 39% 15%;
+  --card: 80 30% 92%;
+  --primary: 100 100% 44%;
+  --primary-foreground: 153 39% 15%;
+  --secondary: 80 30% 85%;
+  --muted: 80 20% 90%;
+  --muted-foreground: 30 30% 40%;
+  --accent: 30 45% 42%;
+  --accent-foreground: 40 33% 98%;
+  --border: 80 20% 85%;
+  --input: 80 20% 85%;
+  --destructive: 0 84% 60%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.container-app {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.surface-card {
+  @apply rounded-3xl border border-border bg-card;
+}
